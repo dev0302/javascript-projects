@@ -1,0 +1,80 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+body{
+    height: 100vh;
+    width: 100vw;
+    background-color: #2C3539;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.container{
+    display: flex;
+    flex-direction: column;
+    background-color: #42555C;
+    /* background-image: radial-gradient( circle 815px at 23.4% -21.8%,  rgba(9,29,85,1) 0.2%, rgba(0,0,0,1) 100.2% ); */
+    color: rgba(245, 245, 245, 0.831);
+    padding: 2rem;
+    border-radius: 1.1rem;
+    gap: 1.1rem;
+    width: 50%;
+}
+.user-container{
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+}
+.input-user-container{
+    display: flex;
+    justify-content: space-between;
+}
+#user-input{
+    outline: none;
+    border: none;
+    padding: 0.45rem;
+    border-radius: 0.25rem;
+    width: 70%;
+}
+#user-input:focus{
+    box-shadow: rgba(163, 161, 161, 0.425) 0px 4px 6px -1px, rgba(178, 175, 175, 0.47) 0px 2px 4px -1px;
+}
+#search-btn{
+    outline: none;
+    border: none;
+    padding: 0.5rem;
+    min-width: 16%;
+    border-radius: 0.25rem;
+    color: grey;
+    transition: transform 0.2s ease;
+}
+#search-btn:hover{
+    transform: scale(1.1);
+    background-color: #001d3d;
+    color: white;
+}
+.circle{
+    /* background logic imp here */
+    background: conic-gradient(#299f5d var(--progress-degree, 0%), #013220 0%);
+    width: 7rem;
+    height: 7rem;
+    border-radius: 50%;
+    border: 2px solid rgb(3, 53, 34);
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1rem;
+    font-weight: 700;
+}
+.progress{
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 1rem;
+    flex-wrap: wrap;
+}

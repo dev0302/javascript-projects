@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Project</title>
+    <link rel="stylesheet" href="WeatherAppProject.css">
+</head>
+<body>
+    <div class="wrapper">
+        <!-- Main Heading -->
+        <h1 id="main_heading">Weather App</h1>
+
+        <!-- Tab Container -->
+        <div class="tab_container">
+            <p class="tab" data-yourWeather>Your Weather</p>
+            <p class="tab" data-searchWeather>Search Weather</p>
+        </div>
+
+        <!-- Weather Container -->
+        <div class="weather_container">
+
+            <!-- Grant Location Access Window -->
+            <div class="sub_container grant_location_container">
+                <img src="./images/location.png" alt="nf" width="80" height="80" loading="lazy">
+                <p>Grant Location Access</p>
+                <p>Allow Access to get weather Information</p>
+                <button class="btn" data-grantAccess>Grant Access</button>
+            </div>
+
+            <!-- Search Weather Form -->
+            <form class="sub_container form_container" data-searchForm>
+                <input placeholder="Search for City...." data-searchInput>
+                <button class="search_button" type="submit">
+                    <img src="./images/search.png" alt="nf" width="20" height="20" loading="lazy">
+                </button>
+            </form>
+
+            <!-- Loading Screen -->
+            <div class="sub_container loading_container">
+                <img src="./images/loading.gif" width="150" height="150">
+                <p>Loading</p>
+            </div>
+
+            <!-- User Weather Info -->
+            <div class="sub_container user_info_container">
+
+                <!-- City Details -->
+                <div class="city_container">
+                    <p data-cityName></p>
+                    <img data-countryIcon>
+                </div>
+
+                <!-- Weather Description -->
+                <p data-weatherDesc></p>
+                <img data-weatherIcon>
+                <p data-temp></p>
+
+                <!-- Parameter Cards -->
+                <div class="parameter_container">
+
+                    <!-- Wind Speed -->
+                    <div class="parameter">
+                        <img src="./images/wind.png">
+                        <p>Windspeed</p>
+                        <p data-windspeed></p>
+                    </div>
+
+                    <!-- Humidity -->
+                    <div class="parameter">
+                        <img src="./images/humidity.png">
+                        <p>Humidity</p>
+                        <p data-humidity></p>
+                    </div>
+
+                    <!-- Cloudiness -->
+                    <div class="parameter">
+                        <img src="./images/cloud.png">
+                        <p>Clouds</p>
+                        <p data-cloudiness></p>
+                    </div>
+
+                    <!-- Pressure -->
+                    <div class="parameter">
+                        <img src="./images/pressure.png">
+                        <p>Pressure</p>
+                        <p data-pressure></p>
+                    </div>
+
+                    <!-- Visibility -->
+                    <div class="parameter">
+                        <img src="./images/visibility.png">
+                        <p>Visibility</p>
+                        <p data-visibility></p>
+                    </div>
+
+                    <!-- Sunrise -->
+                    <div class="parameter">
+                        <img src="./images/sunrise.png">
+                        <p>Sunrise</p>
+                        <p data-sunrise></p>
+                    </div>
+
+                    <!-- Sunset -->
+                    <div class="parameter">
+                        <img src="./images/sunset.png">
+                        <p>Sunset</p>
+                        <p data-sunset></p>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- Script -->
+    <script src="WeatherAppProject2oops.js"></script>
+</body>
+</html>
